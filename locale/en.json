@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Knowledge bases",
+    "description": "Create multiple knowledge bases from plain text, Markdown, HTML, Word (DOCX / DOC), PDF, and EPUB documents, then choose “Knowledge base” from a conversation's “+” menu to mount one or more bases as that session's front knowledge. The “Knowledge bases” sidebar panel creates, renames, describes, and deletes bases and adds or removes documents. A persistent bar above the composer lists every mounted base with its document count and remove button, and clearly says when none is mounted. Once mounted, the assistant retrieves relevant passages from every mounted base for each question into runtime context and can search further with the knowledge_base_search tool. Up to 10 bases can be mounted per session. “Export all” saves every base's extracted text and metadata as one JSON archive (512 MB limit); “Import archive” merges by knowledge-base ID (same ID replaces after confirmation, new ID adds). Scanned or image-only PDFs have no OCR and cannot be read; encrypted or damaged files report per-file errors. Data stays in .dsh/knowledge-base/store.json in the local DSH home (or under DSH_PROFILE_DIR/knowledge-base when the Host provides that variable) and is sent nowhere else; documents remain there if the plugin is uninstalled."
+  }
+}
