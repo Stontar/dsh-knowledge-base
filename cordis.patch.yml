@@ -1,0 +1,6 @@
+# Knowledge base bundle: Host data/retrieval service, sidebar manager panel,
+# multi-base mount picker, and a mounted-base bar above the composer.
+- insert:
+    - id: knowledge-base
+      name: 'dsh-knowledge-base'
+      config: {}
