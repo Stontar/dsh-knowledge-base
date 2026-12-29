@@ -1,0 +1,64 @@
+{
+  "name": "dsh-knowledge-base",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Create multiple knowledge bases from TXT, Markdown, Word, PDF, EPUB, and HTML documents, mount up to ten per session as front knowledge, and export or import all bases as one archive.",
+  "license": "MIT",
+  "author": "Stontar",
+  "homepage": "https://github.com/Stontar/dsh-knowledge-base#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stontar/dsh-knowledge-base.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Stontar/dsh-knowledge-base/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "knowledge-base",
+    "rag",
+    "pdf",
+    "epub",
+    "word"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdfjs-dist": "^4.10.38",
+    "word-extractor": "^1.0.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  }
+}
