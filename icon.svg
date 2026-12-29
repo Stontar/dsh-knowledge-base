@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Knowledge bases">
+  <path d="M5.2 9.1C5.2 7.8 6.2 6.8 7.5 6.8H14C15.8 6.8 17.2 7.6 18 8.9C18.8 7.6 20.2 6.8 22 6.8H28.5C29.8 6.8 30.8 7.8 30.8 9.1V25.4C30.8 26.6 29.9 27.4 28.7 27.4H22C20.4 27.4 19 27.9 18 28.9C17 27.9 15.6 27.4 14 27.4H7.3C6.1 27.4 5.2 26.6 5.2 25.4V9.1Z" fill="#EDF3FF" stroke="#3F63D9" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M18 9V28.8" stroke="#3F63D9" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M9.1 12.3H13.6M9.1 16.1H13.6M9.1 19.9H12.2" stroke="#5A7BE3" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M22.6 12.3H26.8M22.6 16.1H26.8M22.6 19.9H24.8" stroke="#5A7BE3" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24.4 22.7H28.9V28.1L26.65 26.65L24.4 28.1V22.7Z" fill="#4F6EF7"/>
+</svg>
